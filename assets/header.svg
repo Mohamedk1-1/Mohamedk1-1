@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Mohamed Khaled, AI Engineer">
+<style>text{font-family:"Segoe UI",Ubuntu,Helvetica,Arial,sans-serif;text-anchor:middle;fill:#fff}
+.n{font-size:68px;font-weight:800}.r{font-size:32px;font-weight:600;fill:#fde047;opacity:0;animation:r 15s infinite}.s{font-size:20px}
+@keyframes r{0%{opacity:0;transform:translateY(14px)}3%{opacity:1;transform:none}17%{opacity:1;transform:none}20%{opacity:0;transform:translateY(-14px)}100%{opacity:0}}
+.w{animation:w 9s linear infinite}.b{animation-duration:14s;animation-direction:reverse}@keyframes w{to{transform:translateX(-600px)}}
+@media(prefers-reduced-motion:reduce){.w,.r{animation:none}#first{opacity:1}}</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4c1d95"><animate attributeName="stop-color" dur="12s" repeatCount="indefinite" values="#4c1d95;#1e3a8a;#831843;#4c1d95"/></stop><stop offset=".55" stop-color="#1d4ed8"><animate attributeName="stop-color" dur="12s" repeatCount="indefinite" values="#1d4ed8;#a21caf;#4338ca;#1d4ed8"/></stop><stop offset="1" stop-color="#0e7490"><animate attributeName="stop-color" dur="12s" repeatCount="indefinite" values="#0e7490;#c2410c;#0e7490;#0e7490"/></stop></linearGradient><clipPath id="c"><rect width="1200" height="300" rx="20"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="1200" height="300" fill="url(#g)"/>
+<g id="net"><g stroke="#fff" stroke-opacity=".22" stroke-width="1.5"><path d="M44 74L151 48M44 74L153 90M44 74L140 151M44 74L151 198M47 126L151 48M47 126L153 90M47 126L140 151M47 126L151 198M44 172L151 48M44 172L153 90M44 172L140 151M44 172L151 198M151 48L260 70M151 48L245 114M151 48L254 169M153 90L260 70M153 90L245 114M153 90L254 169M140 151L260 70M140 151L245 114M140 151L254 169M151 198L260 70M151 198L245 114M151 198L254 169"/></g>
+<circle r="3" fill="#fde047"><animateMotion dur="3.3s" begin="-2.5s" repeatCount="indefinite" path="M47 126L151 48"/></circle>
+<circle r="3" fill="#fde047"><animateMotion dur="2.3s" begin="-0.1s" repeatCount="indefinite" path="M44 74L140 151"/></circle>
+<circle r="3" fill="#fde047"><animateMotion dur="3.1s" begin="-0.2s" repeatCount="indefinite" path="M153 90L254 169"/></circle>
+<circle r="3" fill="#fde047"><animateMotion dur="2.4s" begin="-1.0s" repeatCount="indefinite" path="M140 151L254 169"/></circle>
+<circle r="3" fill="#fde047"><animateMotion dur="2.1s" begin="-1.9s" repeatCount="indefinite" path="M44 74L153 90"/></circle>
+<circle r="3" fill="#fde047"><animateMotion dur="2.9s" begin="-3.4s" repeatCount="indefinite" path="M151 48L260 70"/></circle>
+<circle r="3" fill="#fde047"><animateMotion dur="3.0s" begin="-2.6s" repeatCount="indefinite" path="M151 48L254 169"/></circle>
+<circle cx="44" cy="74" r="7" fill="#22d3ee"><animate attributeName="r" values="6;9;6" dur="3.0s" repeatCount="indefinite"/></circle>
+<circle cx="47" cy="126" r="7" fill="#22d3ee"><animate attributeName="r" values="6;9;6" dur="3.3s" repeatCount="indefinite"/></circle>
+<circle cx="44" cy="172" r="7" fill="#22d3ee"><animate attributeName="r" values="6;9;6" dur="2.9s" repeatCount="indefinite"/></circle>
+<circle cx="151" cy="48" r="7" fill="#f472b6"><animate attributeName="r" values="6;9;6" dur="2.6s" repeatCount="indefinite"/></circle>
+<circle cx="153" cy="90" r="7" fill="#f472b6"><animate attributeName="r" values="6;9;6" dur="4.0s" repeatCount="indefinite"/></circle>
+<circle cx="140" cy="151" r="7" fill="#f472b6"><animate attributeName="r" values="6;9;6" dur="4.0s" repeatCount="indefinite"/></circle>
+<circle cx="151" cy="198" r="7" fill="#f472b6"><animate attributeName="r" values="6;9;6" dur="3.7s" repeatCount="indefinite"/></circle>
+<circle cx="260" cy="70" r="7" fill="#a3e635"><animate attributeName="r" values="6;9;6" dur="3.4s" repeatCount="indefinite"/></circle>
+<circle cx="245" cy="114" r="7" fill="#a3e635"><animate attributeName="r" values="6;9;6" dur="2.6s" repeatCount="indefinite"/></circle>
+<circle cx="254" cy="169" r="7" fill="#a3e635"><animate attributeName="r" values="6;9;6" dur="2.5s" repeatCount="indefinite"/></circle>
+</g><use href="#net" transform="matrix(-1 0 0 1 1200 0)"/>
+<path class="w b" d="M0 258 C150 232 150 232 300 258 S450 284 600 258 C750 232 750 232 900 258 S1050 284 1200 258 C1350 232 1350 232 1500 258 S1650 284 1800 258 V320 H0 Z" fill="#22d3ee" fill-opacity=".35"/><path class="w" d="M0 272 C150 252 150 252 300 272 S450 292 600 272 C750 252 750 252 900 272 S1050 292 1200 272 C1350 252 1350 252 1500 272 S1650 292 1800 272 V320 H0 Z" fill="#f472b6" fill-opacity=".45"/>
+<text class="n" x="600" y="112">Mohamed Khaled</text>
+<text class="r" x="600" y="168" style="animation-delay:0s" id="first">AI Engineer</text><text class="r" x="600" y="168" style="animation-delay:-12s">Computer Vision</text><text class="r" x="600" y="168" style="animation-delay:-9s">NLP and RAG systems</text><text class="r" x="600" y="168" style="animation-delay:-6s">Speech AI</text><text class="r" x="600" y="168" style="animation-delay:-3s">Reinforcement Learning</text>
+<text class="s" x="600" y="208">Computer Science (Data Science &amp; AI) at Zewail City</text></g>
+</svg>
